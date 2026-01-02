@@ -1,0 +1,103 @@
+:root {
+  --primary: #1b5e20;
+  --secondary: #2e7d32;
+  --accent: #00acc1;
+  --light: #f4fbf7;
+  --dark: #1c1c1c;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(120deg, var(--secondary), var(--accent));
+  color: #fff;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+header h1 {
+  font-size: 2.6rem;
+}
+
+nav {
+  margin-top: 25px;
+}
+
+nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  margin: 6px;
+  text-decoration: none;
+  color: #fff;
+  background: rgba(255,255,255,0.15);
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background: rgba(255,255,255,0.3);
+  transform: translateY(-2px);
+}
+
+.donate-btn {
+  background: #ffca28;
+  color: #1c1c1c;
+  font-weight: bold;
+}
+
+section {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 60px 25px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+h2 {
+  color: var(--primary);
+}
+
+.vm-card {
+  background: #f1f8ff;
+  padding: 30px;
+  border-left: 6px solid var(--accent);
+  border-radius: 14px;
+  margin: 30px 0;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 14px;
+  margin-top: 25px;
+}
+
+.donate-email {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.donate-email a {
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+.trust-note {
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+footer {
+  background: linear-gradient(120deg, var(--primary), var(--secondary));
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+}
